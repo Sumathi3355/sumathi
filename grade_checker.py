@@ -1,6 +1,8 @@
 marks = int(input("Enter marks: "))
 
-if marks >= 90:
+if marks >=95:
+    grade = "A+"
+elif marks >= 90:
     grade = "A"
 elif marks >= 80:
     grade = "B"
